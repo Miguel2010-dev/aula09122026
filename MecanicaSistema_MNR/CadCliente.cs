@@ -21,22 +21,5 @@ namespace MecanicaSistema_MNR
         {
 
         }
-
-        private void btnCancelar_Click(object sender, EventArgs e)
-        {
-            telaInicial telainicial2 = new telaInicial();
-            this.Close();
-            telainicial2.ShowDialog();
-        }
-
-        private void btnCadastrar_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void btnCadastrar_Click_1(object sender, EventArgs e)
-        {
-
-        }
     }
 }

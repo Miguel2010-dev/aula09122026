@@ -38,62 +38,56 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Location = new Point(64, 63);
-            label1.Margin = new Padding(2, 0, 2, 0);
+            label1.Location = new Point(92, 105);
             label1.Name = "label1";
-            label1.Size = new Size(40, 15);
+            label1.Size = new Size(60, 25);
             label1.TabIndex = 0;
             label1.Text = "Login:";
             // 
             // txtLogin
             // 
-            txtLogin.Location = new Point(110, 61);
-            txtLogin.Margin = new Padding(2, 2, 2, 2);
+            txtLogin.Location = new Point(157, 102);
             txtLogin.Name = "txtLogin";
-            txtLogin.Size = new Size(106, 23);
+            txtLogin.Size = new Size(150, 31);
             txtLogin.TabIndex = 1;
             // 
             // txtSenha
             // 
-            txtSenha.Location = new Point(110, 88);
-            txtSenha.Margin = new Padding(2, 2, 2, 2);
+            txtSenha.Location = new Point(157, 139);
             txtSenha.Name = "txtSenha";
-            txtSenha.Size = new Size(106, 23);
+            txtSenha.Size = new Size(150, 31);
             txtSenha.TabIndex = 3;
             // 
             // label2
             // 
             label2.AutoSize = true;
-            label2.Location = new Point(64, 90);
-            label2.Margin = new Padding(2, 0, 2, 0);
+            label2.Location = new Point(92, 142);
             label2.Name = "label2";
-            label2.Size = new Size(42, 15);
+            label2.Size = new Size(64, 25);
             label2.TabIndex = 2;
             label2.Text = "Senha:";
             // 
             // btnLogar
             // 
-            btnLogar.Location = new Point(110, 143);
-            btnLogar.Margin = new Padding(2, 2, 2, 2);
+            btnLogar.Location = new Point(157, 238);
             btnLogar.Name = "btnLogar";
-            btnLogar.Size = new Size(78, 25);
+            btnLogar.Size = new Size(112, 34);
             btnLogar.TabIndex = 4;
             btnLogar.Text = "Logar";
             btnLogar.UseVisualStyleBackColor = true;
-            btnLogar.Click += btnLogar_Click;
+            btnLogar.Click += this.btnLogar_Click;
             // 
             // Login
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.MistyRose;
-            ClientSize = new Size(292, 270);
+            ClientSize = new Size(417, 450);
             Controls.Add(btnLogar);
             Controls.Add(txtSenha);
             Controls.Add(label2);
             Controls.Add(txtLogin);
             Controls.Add(label1);
-            Margin = new Padding(2, 2, 2, 2);
             Name = "Login";
             Text = "Form1";
             ResumeLayout(false);

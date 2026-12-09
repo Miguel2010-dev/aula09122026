@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(CadFornecedor));
             menuStrip1 = new MenuStrip();
             cadastroToolStripMenuItem = new ToolStripMenuItem();
             clientesToolStripMenuItem = new ToolStripMenuItem();
@@ -68,8 +69,6 @@
             label6 = new Label();
             textBox4 = new TextBox();
             label5 = new Label();
-            dateTimePicker1 = new DateTimePicker();
-            label4 = new Label();
             label3 = new Label();
             label2 = new Label();
             textBox1 = new TextBox();
@@ -184,8 +183,8 @@
             // 
             // pictureBox1
             // 
-            pictureBox1.Image = Properties.Resources.artworks_cGZzsSI3LHT0NyfC_CV1j9Q_t500x500;
-            pictureBox1.Location = new Point(1270, 48);
+            pictureBox1.Image = (Image)resources.GetObject("pictureBox1.Image");
+            pictureBox1.Location = new Point(1251, 47);
             pictureBox1.Name = "pictureBox1";
             pictureBox1.Size = new Size(148, 105);
             pictureBox1.SizeMode = PictureBoxSizeMode.StretchImage;
@@ -198,9 +197,9 @@
             label14.Font = new Font("Segoe UI", 18F, FontStyle.Bold, GraphicsUnit.Point, 0);
             label14.Location = new Point(584, 45);
             label14.Name = "label14";
-            label14.Size = new Size(345, 48);
+            label14.Size = new Size(400, 48);
             label14.TabIndex = 63;
-            label14.Text = "Cadastro de Cliente";
+            label14.Text = "Cadstro de Fornecedor";
             label14.TextAlign = ContentAlignment.BottomRight;
             // 
             // button3
@@ -256,7 +255,7 @@
             // maskedTextBox2
             // 
             maskedTextBox2.Font = new Font("Gadugi", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            maskedTextBox2.Location = new Point(174, 307);
+            maskedTextBox2.Location = new Point(171, 275);
             maskedTextBox2.Mask = "(00)00000-0000";
             maskedTextBox2.Name = "maskedTextBox2";
             maskedTextBox2.Size = new Size(165, 39);
@@ -265,10 +264,10 @@
             // maskedTextBox1
             // 
             maskedTextBox1.Font = new Font("Gadugi", 12F, FontStyle.Regular, GraphicsUnit.Point, 0);
-            maskedTextBox1.Location = new Point(121, 208);
-            maskedTextBox1.Mask = "000.000.000-00";
+            maskedTextBox1.Location = new Point(135, 218);
+            maskedTextBox1.Mask = "00.000.000/0000-00";
             maskedTextBox1.Name = "maskedTextBox1";
-            maskedTextBox1.Size = new Size(165, 39);
+            maskedTextBox1.Size = new Size(224, 39);
             maskedTextBox1.TabIndex = 68;
             // 
             // label13
@@ -385,7 +384,7 @@
             // textBox5
             // 
             textBox5.Font = new Font("Gadugi", 11F);
-            textBox5.Location = new Point(267, 115);
+            textBox5.Location = new Point(310, 129);
             textBox5.Name = "textBox5";
             textBox5.Size = new Size(150, 37);
             textBox5.TabIndex = 46;
@@ -394,16 +393,16 @@
             // 
             label6.AutoSize = true;
             label6.Font = new Font("Gadugi", 11F, FontStyle.Bold);
-            label6.Location = new Point(61, 118);
+            label6.Location = new Point(59, 132);
             label6.Name = "label6";
-            label6.Size = new Size(200, 26);
+            label6.Size = new Size(245, 26);
             label6.TabIndex = 45;
-            label6.Text = "Código do cliente:";
+            label6.Text = "Código do fornecedor:";
             // 
             // textBox4
             // 
             textBox4.Font = new Font("Gadugi", 11F);
-            textBox4.Location = new Point(152, 364);
+            textBox4.Location = new Point(149, 332);
             textBox4.Name = "textBox4";
             textBox4.Size = new Size(296, 37);
             textBox4.TabIndex = 44;
@@ -412,35 +411,17 @@
             // 
             label5.AutoSize = true;
             label5.Font = new Font("Gadugi", 11F, FontStyle.Bold);
-            label5.Location = new Point(63, 367);
+            label5.Location = new Point(60, 335);
             label5.Name = "label5";
             label5.Size = new Size(83, 26);
             label5.TabIndex = 43;
             label5.Text = "E-mail:";
             // 
-            // dateTimePicker1
-            // 
-            dateTimePicker1.Font = new Font("Gadugi", 11F);
-            dateTimePicker1.Location = new Point(288, 256);
-            dateTimePicker1.Name = "dateTimePicker1";
-            dateTimePicker1.Size = new Size(300, 37);
-            dateTimePicker1.TabIndex = 42;
-            // 
-            // label4
-            // 
-            label4.AutoSize = true;
-            label4.Font = new Font("Gadugi", 11F, FontStyle.Bold);
-            label4.Location = new Point(58, 263);
-            label4.Name = "label4";
-            label4.Size = new Size(224, 26);
-            label4.TabIndex = 41;
-            label4.Text = "Data de nascimento:";
-            // 
             // label3
             // 
             label3.AutoSize = true;
             label3.Font = new Font("Gadugi", 11F, FontStyle.Bold);
-            label3.Location = new Point(61, 311);
+            label3.Location = new Point(58, 279);
             label3.Name = "label3";
             label3.Size = new Size(107, 26);
             label3.TabIndex = 40;
@@ -450,16 +431,16 @@
             // 
             label2.AutoSize = true;
             label2.Font = new Font("Gadugi", 11F, FontStyle.Bold);
-            label2.Location = new Point(58, 216);
+            label2.Location = new Point(56, 230);
             label2.Name = "label2";
-            label2.Size = new Size(57, 26);
+            label2.Size = new Size(73, 26);
             label2.TabIndex = 39;
-            label2.Text = "CPF:";
+            label2.Text = "CNPJ:";
             // 
             // textBox1
             // 
             textBox1.Font = new Font("Gadugi", 11F);
-            textBox1.Location = new Point(248, 161);
+            textBox1.Location = new Point(246, 175);
             textBox1.Name = "textBox1";
             textBox1.Size = new Size(333, 37);
             textBox1.TabIndex = 38;
@@ -468,16 +449,17 @@
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Gadugi", 11F, FontStyle.Bold);
-            label1.Location = new Point(58, 164);
+            label1.Location = new Point(56, 178);
             label1.Name = "label1";
-            label1.Size = new Size(184, 26);
+            label1.Size = new Size(144, 26);
             label1.TabIndex = 37;
-            label1.Text = "Nome completo:";
+            label1.Text = "Razão social:";
             // 
             // CadFornecedor
             // 
             AutoScaleDimensions = new SizeF(10F, 25F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackColor = SystemColors.ActiveCaption;
             ClientSize = new Size(1425, 579);
             Controls.Add(menuStrip1);
             Controls.Add(textBox12);
@@ -507,8 +489,6 @@
             Controls.Add(label6);
             Controls.Add(textBox4);
             Controls.Add(label5);
-            Controls.Add(dateTimePicker1);
-            Controls.Add(label4);
             Controls.Add(label3);
             Controls.Add(label2);
             Controls.Add(textBox1);
@@ -564,8 +544,6 @@
         private Label label6;
         private TextBox textBox4;
         private Label label5;
-        private DateTimePicker dateTimePicker1;
-        private Label label4;
         private Label label3;
         private Label label2;
         private TextBox textBox1;
